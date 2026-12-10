@@ -1,0 +1,95 @@
+{
+  "_comment": "Slot positions on the 640x360 game screen, measured on the confirmed backgrounds. 'center' points are sprite centres, 'bottom' points are bottom-centre anchors. Proposal values: tune while playing.",
+  "screen": { "w": 640, "h": 360 },
+  "grill": {
+    "background": "bg_grill",
+    "receiptRail": { "x": 4, "y": 2, "w": 632, "h": 44 },
+    "captionBar": { "x": 0, "y": 338, "w": 640, "h": 22 },
+    "meatSlots": {
+      "anchor": "center", "cols": 2, "rows": 3,
+      "points": [
+        { "id": "M1", "x": 66, "y": 94 }, { "id": "M2", "x": 143, "y": 94 },
+        { "id": "M3", "x": 59, "y": 170 }, { "id": "M4", "x": 136, "y": 170 },
+        { "id": "M5", "x": 53, "y": 247 }, { "id": "M6", "x": 130, "y": 247 }
+      ]
+    },
+    "eggSlots": {
+      "anchor": "center", "cols": 3, "rows": 2,
+      "points": [
+        { "id": "E1", "x": 225, "y": 133, "w": 40, "h": 42 }, { "id": "E2", "x": 283, "y": 133, "w": 40, "h": 42 }, { "id": "E3", "x": 341, "y": 133, "w": 40, "h": 42 },
+        { "id": "E4", "x": 218, "y": 224, "w": 44, "h": 46 }, { "id": "E5", "x": 282, "y": 224, "w": 44, "h": 46 }, { "id": "E6", "x": 346, "y": 224, "w": 44, "h": 46 }
+      ]
+    },
+    "breadSlots": {
+      "anchor": "center", "cols": 4, "rows": 3,
+      "points": [
+        { "id": "B1", "x": 407, "y": 97 }, { "id": "B2", "x": 467, "y": 97 }, { "id": "B3", "x": 527, "y": 97 }, { "id": "B4", "x": 587, "y": 97 },
+        { "id": "B5", "x": 413, "y": 179 }, { "id": "B6", "x": 474, "y": 179 }, { "id": "B7", "x": 535, "y": 179 }, { "id": "B8", "x": 596, "y": 179 },
+        { "id": "B9", "x": 420, "y": 261 }, { "id": "B10", "x": 481, "y": 261 }, { "id": "B11", "x": 543, "y": 261 }, { "id": "B12", "x": 605, "y": 261 }
+      ]
+    },
+    "frontRow": {
+      "anchor": "bottom", "y": 336,
+      "items": [
+        { "sprite": "bin_ham", "x": 40 },
+        { "sprite": "bin_bacon", "x": 92 },
+        { "sprite": "trash", "x": 140 },
+        { "sprite": "bottle_egg", "x": 196 },
+        { "sprite": "tray", "x": 274 },
+        { "sprite": "bag_bread", "x": 372 },
+        { "sprite": "block_margarine", "x": 422 },
+        { "sprite": "tub_sauce", "x": 470 },
+        { "sprite": "tub_cheese", "x": 518 },
+        { "sprite": "tub_cabbage", "x": 566 },
+        { "sprite": "wrapper_stack", "x": 614 }
+      ]
+    },
+    "traySlots": {
+      "_comment": "Click rectangles (top-left x, y, w, h) of the three tray sections, splitting the tray sprite (104x46 at bottom-centre x 274, y 336) into thirds.",
+      "egg": { "x": 222, "y": 290, "w": 34, "h": 46 },
+      "ham": { "x": 256, "y": 290, "w": 35, "h": 46 },
+      "bacon": { "x": 291, "y": 290, "w": 35, "h": 46 }
+    },
+    "arrowRight": { "x": 626, "y": 150, "w": 14, "h": 60, "to": "counter" },
+    "hands": {
+      "anchor": "bottom",
+      "left": { "x": 160, "y": 412 },
+      "right": { "x": 480, "y": 412 }
+    }
+  },
+  "counter": {
+    "background": "bg_counter",
+    "receiptRail": { "x": 4, "y": 2, "w": 632, "h": 44 },
+    "captionBar": { "x": 0, "y": 338, "w": 640, "h": 22 },
+    "shelfSlots": {
+      "anchor": "center",
+      "points": [
+        { "id": "P1", "x": 70, "y": 286 }, { "id": "P2", "x": 170, "y": 286 }, { "id": "P3", "x": 270, "y": 286 },
+        { "id": "P4", "x": 370, "y": 286 }, { "id": "P5", "x": 470, "y": 286 }, { "id": "P6", "x": 570, "y": 286 }
+      ]
+    },
+    "bagSlots": {
+      "anchor": "bottom", "y": 214,
+      "points": [
+        { "id": "G1", "x": 120 }, { "id": "G2", "x": 220 }, { "id": "G3", "x": 320 }, { "id": "G4", "x": 420 }, { "id": "G5", "x": 520 }
+      ]
+    },
+    "customerSlots": {
+      "anchor": "bottom", "y": 168,
+      "points": [
+        { "id": "C1", "x": 120 }, { "id": "C2", "x": 220 }, { "id": "C3", "x": 320 }, { "id": "C4", "x": 420 }, { "id": "C5", "x": 520 }
+      ]
+    },
+    "arrowLeft": { "x": 0, "y": 150, "w": 14, "h": 60, "to": "grill" },
+    "hands": {
+      "anchor": "bottom",
+      "left": { "x": 160, "y": 412 },
+      "right": { "x": 480, "y": 412 }
+    }
+  },
+  "hud": {
+    "_comment": "Top corners shared by both play screens (PRD 5.2). Top-left x,y,w,h rectangles.",
+    "timeLeft": { "x": 4, "y": 2, "w": 52, "h": 44 },
+    "sales": { "x": 584, "y": 2, "w": 52, "h": 44 }
+  }
+}

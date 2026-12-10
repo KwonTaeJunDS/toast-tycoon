@@ -1,0 +1,19 @@
+{
+  "_comment": "Sound files generated with Higgsfield on 2026-12-09 (15 effects with mirelo_text_to_audio, 1 music loop with elevenlabs_music_v2). Effects are normalised to about -20 dB mean. 'volume' is a suggested playback volume (0-1).",
+  "bgm_loop": { "file": "bgm_loop.mp3", "loop": true, "volume": 0.25, "use": "근무 중 배경음" },
+  "sizzle_loop": { "file": "sizzle_loop.mp3", "loop": true, "volume": 0.35, "use": "철판에 굽는 재료가 있는 동안" },
+  "order_bell": { "file": "order_bell.mp3", "volume": 0.8, "use": "주문 묶음 도착" },
+  "pour_egg": { "file": "pour_egg.mp3", "volume": 0.7, "use": "계란물 붓기" },
+  "flip": { "file": "flip.mp3", "volume": 0.7, "use": "뒤집기" },
+  "tongs": { "file": "tongs.mp3", "volume": 0.6, "use": "트레이에 담기, 트레이에서 꺼내기" },
+  "spread": { "file": "spread.mp3", "volume": 0.6, "use": "마가린, 소스 바르기" },
+  "place": { "file": "place.mp3", "volume": 0.7, "use": "빵, 햄, 베이컨, 치즈, 양배추 놓기" },
+  "wrap": { "file": "wrap.mp3", "volume": 0.7, "use": "포장, 봉투에 담기" },
+  "cash": { "file": "cash.mp3", "volume": 0.8, "use": "봉투 건네기" },
+  "burnt": { "file": "burnt.mp3", "volume": 0.8, "use": "재료가 탔을 때" },
+  "steps": { "file": "steps.mp3", "volume": 0.6, "use": "화면 전환" },
+  "deny": { "file": "deny.mp3", "volume": 0.6, "use": "잘못 눌렀을 때" },
+  "appear": { "file": "appear.mp3", "volume": 0.8, "use": "사장님 등장" },
+  "button": { "file": "button.mp3", "volume": 0.7, "use": "타이틀·결과 화면 버튼" },
+  "result_jingle": { "file": "result_jingle.mp3", "volume": 0.8, "use": "결과 화면 진입" }
+}

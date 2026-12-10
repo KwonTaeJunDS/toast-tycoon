@@ -1,0 +1,650 @@
+{
+  "bacon_burnt": {
+    "file": "bacon_burnt.png",
+    "h": 40,
+    "source": "meat_states.png",
+    "source_box": [
+      932,
+      453,
+      1284,
+      689
+    ],
+    "w": 60
+  },
+  "bacon_done": {
+    "file": "bacon_done.png",
+    "h": 40,
+    "source": "meat_states.png",
+    "source_box": [
+      496,
+      453,
+      847,
+      689
+    ],
+    "w": 60
+  },
+  "bacon_raw": {
+    "file": "bacon_raw.png",
+    "h": 41,
+    "source": "meat_states.png",
+    "source_box": [
+      60,
+      453,
+      411,
+      690
+    ],
+    "w": 60
+  },
+  "bag_bread": {
+    "file": "bag_bread.png",
+    "h": 42,
+    "source": "containers.png",
+    "source_box": [
+      1038,
+      29,
+      1300,
+      371
+    ],
+    "w": 32
+  },
+  "bag_empty": {
+    "file": "bag_empty.png",
+    "h": 78,
+    "source": "equipment.png",
+    "source_box": [
+      132,
+      399,
+      376,
+      702
+    ],
+    "w": 63
+  },
+  "bag_full": {
+    "file": "bag_full.png",
+    "h": 78,
+    "source": "equipment.png",
+    "source_box": [
+      564,
+      399,
+      808,
+      702
+    ],
+    "w": 63
+  },
+  "bg_counter": {
+    "file": "bg_counter.png",
+    "h": 360,
+    "source": "bg_counter.png",
+    "source_box": [
+      3,
+      0,
+      1340,
+      752
+    ],
+    "w": 640
+  },
+  "bg_grill": {
+    "file": "bg_grill.png",
+    "h": 360,
+    "source": "bg_grill.png",
+    "source_box": [
+      3,
+      0,
+      1340,
+      752
+    ],
+    "w": 640
+  },
+  "bin_bacon": {
+    "file": "bin_bacon.png",
+    "h": 40,
+    "source": "containers.png",
+    "source_box": [
+      380,
+      83,
+      647,
+      359
+    ],
+    "w": 39
+  },
+  "bin_ham": {
+    "file": "bin_ham.png",
+    "h": 40,
+    "source": "containers.png",
+    "source_box": [
+      49,
+      83,
+      317,
+      359
+    ],
+    "w": 39
+  },
+  "block_margarine": {
+    "file": "block_margarine.png",
+    "h": 40,
+    "source": "containers.png",
+    "source_box": [
+      36,
+      441,
+      316,
+      711
+    ],
+    "w": 41
+  },
+  "boss": {
+    "file": "boss.png",
+    "h": 118,
+    "source": "characters.png",
+    "source_box": [
+      1040,
+      109,
+      1333,
+      740
+    ],
+    "w": 55
+  },
+  "bottle_egg": {
+    "file": "bottle_egg.png",
+    "h": 42,
+    "source": "containers.png",
+    "source_box": [
+      761,
+      29,
+      913,
+      371
+    ],
+    "w": 19
+  },
+  "bread_burnt": {
+    "file": "bread_burnt.png",
+    "h": 55,
+    "source": "bread_states.png",
+    "source_box": [
+      1032,
+      226,
+      1321,
+      522
+    ],
+    "w": 54
+  },
+  "bread_buttered": {
+    "file": "bread_buttered.png",
+    "h": 55,
+    "source": "bread_states.png",
+    "source_box": [
+      360,
+      226,
+      649,
+      522
+    ],
+    "w": 54
+  },
+  "bread_done": {
+    "file": "bread_done.png",
+    "h": 55,
+    "source": "bread_states.png",
+    "source_box": [
+      695,
+      226,
+      985,
+      522
+    ],
+    "w": 54
+  },
+  "bread_raw": {
+    "file": "bread_raw.png",
+    "h": 55,
+    "source": "bread_states.png",
+    "source_box": [
+      23,
+      226,
+      313,
+      522
+    ],
+    "w": 54
+  },
+  "cabbage": {
+    "file": "cabbage.png",
+    "h": 46,
+    "source": "toppings.png",
+    "source_box": [
+      365,
+      237,
+      650,
+      521
+    ],
+    "w": 46
+  },
+  "cheese": {
+    "file": "cheese.png",
+    "h": 43,
+    "source": "toppings.png",
+    "source_box": [
+      46,
+      255,
+      308,
+      509
+    ],
+    "w": 44
+  },
+  "cust_hoodie": {
+    "file": "cust_hoodie.png",
+    "h": 118,
+    "source": "characters.png",
+    "source_box": [
+      2,
+      60,
+      351,
+      740
+    ],
+    "w": 61
+  },
+  "cust_office": {
+    "file": "cust_office.png",
+    "h": 118,
+    "source": "characters.png",
+    "source_box": [
+      362,
+      73,
+      657,
+      740
+    ],
+    "w": 52
+  },
+  "egg_burnt": {
+    "file": "egg_burnt.png",
+    "h": 46,
+    "source": "egg_states.png",
+    "source_box": [
+      1034,
+      229,
+      1318,
+      527
+    ],
+    "w": 44
+  },
+  "egg_done": {
+    "file": "egg_done.png",
+    "h": 46,
+    "source": "egg_states.png",
+    "source_box": [
+      698,
+      229,
+      982,
+      526
+    ],
+    "w": 44
+  },
+  "egg_half": {
+    "file": "egg_half.png",
+    "h": 46,
+    "source": "egg_states.png",
+    "source_box": [
+      362,
+      229,
+      646,
+      526
+    ],
+    "w": 44
+  },
+  "egg_raw": {
+    "file": "egg_raw.png",
+    "h": 46,
+    "source": "egg_states.png",
+    "source_box": [
+      26,
+      229,
+      311,
+      525
+    ],
+    "w": 44
+  },
+  "ham_burnt": {
+    "file": "ham_burnt.png",
+    "h": 47,
+    "source": "meat_states.png",
+    "source_box": [
+      939,
+      56,
+      1278,
+      376
+    ],
+    "w": 50
+  },
+  "ham_done": {
+    "file": "ham_done.png",
+    "h": 48,
+    "source": "meat_states.png",
+    "source_box": [
+      511,
+      67,
+      831,
+      376
+    ],
+    "w": 50
+  },
+  "ham_raw": {
+    "file": "ham_raw.png",
+    "h": 48,
+    "source": "meat_states.png",
+    "source_box": [
+      74,
+      67,
+      394,
+      376
+    ],
+    "w": 50
+  },
+  "hand_l_bare_grip": {
+    "file": "hand_l_bare_grip.png",
+    "h": 140,
+    "source": "hands.png",
+    "source_box": [
+      1046,
+      51,
+      1250,
+      344
+    ],
+    "w": 98
+  },
+  "hand_l_bare_open": {
+    "file": "hand_l_bare_open.png",
+    "h": 161,
+    "source": "hands.png",
+    "source_box": [
+      712,
+      8,
+      947,
+      344
+    ],
+    "w": 112
+  },
+  "hand_l_glove_open": {
+    "file": "hand_l_glove_open.png",
+    "h": 161,
+    "source": "hands.png",
+    "source_box": [
+      40,
+      8,
+      283,
+      344
+    ],
+    "w": 116
+  },
+  "hand_l_glove_pinch": {
+    "file": "hand_l_glove_pinch.png",
+    "h": 157,
+    "source": "hands.png",
+    "source_box": [
+      376,
+      16,
+      605,
+      344
+    ],
+    "w": 110
+  },
+  "hand_r_bottle": {
+    "file": "hand_r_bottle.png",
+    "h": 170,
+    "source": "hands.png",
+    "source_box": [
+      721,
+      396,
+      967,
+      752
+    ],
+    "w": 118
+  },
+  "hand_r_margarine": {
+    "file": "hand_r_margarine.png",
+    "h": 171,
+    "source": "hands_extra.png",
+    "source_box": [
+      222,
+      20,
+      490,
+      733
+    ],
+    "w": 64
+  },
+  "hand_r_open": {
+    "file": "hand_r_open.png",
+    "h": 159,
+    "source": "hands.png",
+    "source_box": [
+      1056,
+      410,
+      1304,
+      743
+    ],
+    "w": 119
+  },
+  "hand_r_sauce": {
+    "file": "hand_r_sauce.png",
+    "h": 171,
+    "source": "hands_extra.png",
+    "source_box": [
+      889,
+      20,
+      1135,
+      733
+    ],
+    "w": 59
+  },
+  "hand_r_tongs": {
+    "file": "hand_r_tongs.png",
+    "h": 173,
+    "source": "hands.png",
+    "source_box": [
+      100,
+      380,
+      295,
+      741
+    ],
+    "w": 93
+  },
+  "hand_r_turner": {
+    "file": "hand_r_turner.png",
+    "h": 181,
+    "source": "hands.png",
+    "source_box": [
+      404,
+      373,
+      631,
+      752
+    ],
+    "w": 109
+  },
+  "margarine": {
+    "file": "margarine.png",
+    "h": 46,
+    "source": "toppings.png",
+    "source_box": [
+      1027,
+      244,
+      1292,
+      509
+    ],
+    "w": 46
+  },
+  "receipt": {
+    "file": "receipt.png",
+    "h": 60,
+    "source": "equipment.png",
+    "source_box": [
+      982,
+      433,
+      1188,
+      691
+    ],
+    "w": 48
+  },
+  "rider": {
+    "file": "rider.png",
+    "h": 118,
+    "source": "characters.png",
+    "source_box": [
+      669,
+      64,
+      1018,
+      740
+    ],
+    "w": 61
+  },
+  "sauce": {
+    "file": "sauce.png",
+    "h": 46,
+    "source": "toppings.png",
+    "source_box": [
+      700,
+      244,
+      966,
+      516
+    ],
+    "w": 45
+  },
+  "toast_bacon": {
+    "file": "toast_bacon.png",
+    "h": 60,
+    "source": "toasts.png",
+    "source_box": [
+      937,
+      36,
+      1246,
+      345
+    ],
+    "w": 60
+  },
+  "toast_hamcheese": {
+    "file": "toast_hamcheese.png",
+    "h": 58,
+    "source": "toasts.png",
+    "source_box": [
+      98,
+      36,
+      407,
+      337
+    ],
+    "w": 60
+  },
+  "toast_hamspecial": {
+    "file": "toast_hamspecial.png",
+    "h": 58,
+    "source": "toasts.png",
+    "source_box": [
+      518,
+      36,
+      826,
+      336
+    ],
+    "w": 60
+  },
+  "trash": {
+    "file": "trash.png",
+    "h": 40,
+    "source": "equipment.png",
+    "source_box": [
+      587,
+      66,
+      777,
+      328
+    ],
+    "w": 29
+  },
+  "tray": {
+    "file": "tray.png",
+    "h": 46,
+    "source": "equipment.png",
+    "source_box": [
+      82,
+      99,
+      450,
+      322
+    ],
+    "w": 104
+  },
+  "tub_cabbage": {
+    "file": "tub_cabbage.png",
+    "h": 40,
+    "source": "containers.png",
+    "source_box": [
+      1037,
+      453,
+      1294,
+      723
+    ],
+    "w": 38
+  },
+  "tub_cheese": {
+    "file": "tub_cheese.png",
+    "h": 40,
+    "source": "containers.png",
+    "source_box": [
+      711,
+      454,
+      964,
+      723
+    ],
+    "w": 38
+  },
+  "tub_sauce": {
+    "file": "tub_sauce.png",
+    "h": 42,
+    "source": "containers.png",
+    "source_box": [
+      384,
+      394,
+      634,
+      723
+    ],
+    "w": 32
+  },
+  "wrapped_bacon": {
+    "file": "wrapped_bacon.png",
+    "h": 68,
+    "source": "toasts.png",
+    "source_box": [
+      926,
+      404,
+      1257,
+      717
+    ],
+    "w": 72
+  },
+  "wrapped_hamcheese": {
+    "file": "wrapped_hamcheese.png",
+    "h": 68,
+    "source": "toasts.png",
+    "source_box": [
+      87,
+      404,
+      418,
+      717
+    ],
+    "w": 72
+  },
+  "wrapped_hamspecial": {
+    "file": "wrapped_hamspecial.png",
+    "h": 68,
+    "source": "toasts.png",
+    "source_box": [
+      507,
+      404,
+      837,
+      717
+    ],
+    "w": 72
+  },
+  "wrapper_stack": {
+    "file": "wrapper_stack.png",
+    "h": 40,
+    "source": "equipment.png",
+    "source_box": [
+      971,
+      94,
+      1222,
+      327
+    ],
+    "w": 43
+  }
+}
